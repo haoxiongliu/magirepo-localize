@@ -1,0 +1,9 @@
+tmp/
+.codex
+__pycache__/
+*.py[cod]
+**/.archived/**
+resources/**
+!resources/
+!resources/**/
+!resources/**/demo_[0-9]*
